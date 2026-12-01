@@ -19,6 +19,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0169-majority-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prassu-codes/CODE-VAULT/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/prassu-codes/CODE-VAULT/tree/master/0349-intersection-of-two-arrays) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/0442-find-all-duplicates-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Binary Search
 |  |
@@ -31,6 +32,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0169-majority-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prassu-codes/CODE-VAULT/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/prassu-codes/CODE-VAULT/tree/master/0349-intersection-of-two-arrays) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/0442-find-all-duplicates-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
 |  |
@@ -39,6 +41,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0169-majority-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prassu-codes/CODE-VAULT/tree/master/0217-contains-duplicate) |
 | [0349-intersection-of-two-arrays](https://github.com/prassu-codes/CODE-VAULT/tree/master/0349-intersection-of-two-arrays) |
+| [0442-find-all-duplicates-in-an-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/0442-find-all-duplicates-in-an-array) |
 ## Divide and Conquer
 |  |
 | ------- |
