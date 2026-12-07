@@ -23,6 +23,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0229-majority-element-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/prassu-codes/CODE-VAULT/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/prassu-codes/CODE-VAULT/tree/master/0496-next-greater-element-i) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Binary Search
 |  |
@@ -47,6 +48,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0229-majority-element-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/prassu-codes/CODE-VAULT/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/prassu-codes/CODE-VAULT/tree/master/0496-next-greater-element-i) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -81,6 +83,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0020-valid-parentheses](https://github.com/prassu-codes/CODE-VAULT/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/prassu-codes/CODE-VAULT/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/prassu-codes/CODE-VAULT/tree/master/0155-min-stack) |
+| [0496-next-greater-element-i](https://github.com/prassu-codes/CODE-VAULT/tree/master/0496-next-greater-element-i) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -89,4 +92,8 @@ DSA Solutions and Key Patterns - DSA404
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/prassu-codes/CODE-VAULT/tree/master/0155-min-stack) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0496-next-greater-element-i](https://github.com/prassu-codes/CODE-VAULT/tree/master/0496-next-greater-element-i) |
 <!---LeetCode Topics End-->
