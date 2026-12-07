@@ -6,6 +6,7 @@ DSA Solutions and Key Patterns - DSA404
 ## Math
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/prassu-codes/CODE-VAULT/tree/master/0150-evaluate-reverse-polish-notation) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/prassu-codes/CODE-VAULT/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Enumeration
 |  |
@@ -16,6 +17,7 @@ DSA Solutions and Key Patterns - DSA404
 | ------- |
 | [0001-two-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0027-remove-element) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/prassu-codes/CODE-VAULT/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prassu-codes/CODE-VAULT/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0229-majority-element-ii) |
@@ -77,6 +79,7 @@ DSA Solutions and Key Patterns - DSA404
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/prassu-codes/CODE-VAULT/tree/master/0020-valid-parentheses) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/prassu-codes/CODE-VAULT/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Bracket Sequences
 |  |
 | ------- |
