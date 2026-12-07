@@ -80,8 +80,13 @@ DSA Solutions and Key Patterns - DSA404
 | ------- |
 | [0020-valid-parentheses](https://github.com/prassu-codes/CODE-VAULT/tree/master/0020-valid-parentheses) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/prassu-codes/CODE-VAULT/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/prassu-codes/CODE-VAULT/tree/master/0155-min-stack) |
 ## Bracket Sequences
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/prassu-codes/CODE-VAULT/tree/master/0020-valid-parentheses) |
+## Design
+|  |
+| ------- |
+| [0155-min-stack](https://github.com/prassu-codes/CODE-VAULT/tree/master/0155-min-stack) |
 <!---LeetCode Topics End-->
