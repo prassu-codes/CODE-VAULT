@@ -7,9 +7,10 @@
 class Solution:
     def postorderTraversal(self, root: TreeNode | None) -> list[int]:
         result=[] 
-        stack=[root] 
+        stack=[] 
         if root is None:
-            return result
+            return result 
+        stack.append(root)
         while stack:
             curr=stack.pop()
             result.append(curr.val)
