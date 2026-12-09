@@ -112,6 +112,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0102-binary-tree-level-order-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0112-path-sum) |
+| [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
 ## Depth-First Search
@@ -120,6 +121,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0094-binary-tree-inorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0094-binary-tree-inorder-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0112-path-sum) |
+| [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
 ## Binary Tree
@@ -129,6 +131,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0102-binary-tree-level-order-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0112-path-sum) |
+| [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
 ## Breadth-First Search
@@ -137,4 +140,8 @@ DSA Solutions and Key Patterns - DSA404
 | [0102-binary-tree-level-order-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0112-path-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0112-path-sum) |
+## Backtracking
+|  |
+| ------- |
+| [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 <!---LeetCode Topics End-->
