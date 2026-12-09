@@ -6,12 +6,11 @@ class Solution:
         queue=deque([root])
         depth=0
         while queue:
-            n=len(queue)
-            for i in range(n):
+            for i in range(len(queue)):
                 curr=queue.popleft()
                 if curr.left is not None:
                     queue.append(curr.left)
                 if curr.right is not None:
                     queue.append(curr.right)
-            depth+=1
+            depth+=1 
         return depth
