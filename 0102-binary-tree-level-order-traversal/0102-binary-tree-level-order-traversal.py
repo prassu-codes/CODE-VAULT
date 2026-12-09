@@ -9,20 +9,20 @@ class Solution:
         from collections import deque
         if not root:
             return []
-        result = []
-        queue = deque([root])
+        res=[]
+        queue=deque([root])
         while queue:
-            level_size = len(queue)
-            level = []
-            for i in range(level_size):
-                node = queue.popleft()
+            n=len(queue)
+            level=[]
+            for i in range(n):
+                node=queue.popleft()
                 level.append(node.val)
                 if node.left:
                     queue.append(node.left)
                 if node.right:
                     queue.append(node.right)
-            result.append(level)
-        return result
+            res.append(level)
+        return res
         
             
         
