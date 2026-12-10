@@ -115,6 +115,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -134,6 +135,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -144,4 +146,8 @@ DSA Solutions and Key Patterns - DSA404
 |  |
 | ------- |
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
