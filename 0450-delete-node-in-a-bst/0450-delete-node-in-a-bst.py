@@ -11,12 +11,12 @@ class Solution:
                 return root.right
             if root.right is None:
                 return root.left
-            #two children with predecessor (do dry run to understand)
-            curr=root.left
-            while curr.right:
-                curr=curr.right
+            #two children with successor (do dry run to understand)
+            curr=root.right
+            while curr.left:
+                curr=curr.left
             root.val=curr.val
-            root.left=self.deleteNode(root.left,curr.val)
+            root.right=self.deleteNode(root.right,curr.val)
         return root
 
         
