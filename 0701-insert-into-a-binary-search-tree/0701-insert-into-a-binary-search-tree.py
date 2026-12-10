@@ -1,10 +1,18 @@
 class Solution:
-    def insertIntoBST(self, root: TreeNode | None, val: int) -> TreeNode | None: 
-        if not root:
-            return TreeNode(val)
-        if val<root.val:
-            root.left=self.insertIntoBST(root.left,val)
-        if val>root.val:
-            root.right=self.insertIntoBST(root.right,val)
+    def insertIntoBST(self, root: TreeNode | None, val: int) -> TreeNode | None:
+        new=TreeNode(val)
+        if root is None:
+            return new
+        curr=root
+        while True:
+            if val<curr.val:
+                if curr.left is None:
+                    curr.left=new
+                    break
+                curr=curr.left
+            else:
+                if curr.right is None:
+                    curr.right=new
+                    break
+                curr=curr.right
         return root
-        
