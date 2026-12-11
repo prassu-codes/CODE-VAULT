@@ -7,6 +7,7 @@ DSA Solutions and Key Patterns - DSA404
 |  |
 | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/prassu-codes/CODE-VAULT/tree/master/0150-evaluate-reverse-polish-notation) |
+| [2235-add-two-integers](https://github.com/prassu-codes/CODE-VAULT/tree/master/2235-add-two-integers) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/prassu-codes/CODE-VAULT/tree/master/3345-smallest-divisible-digit-product-i) |
 ## Enumeration
 |  |
