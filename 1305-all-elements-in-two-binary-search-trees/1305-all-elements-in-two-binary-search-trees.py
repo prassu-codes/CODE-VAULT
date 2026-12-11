@@ -1,13 +1,29 @@
+
 class Solution:
     def getAllElements(self, root1, root2):
-        def getElements(node,e):
-            if not node:
+        def inorder(root, arr):
+            if root is None:
                 return
-            getElements(node.left,e)
-            e.append(node.val)
-            getElements(node.right,e)
-        e1=[]
-        e2=[]
-        getElements(root1,e1)
-        getElements(root2,e2)
-        return sorted(e1+e2)
+            inorder(root.left,arr)
+            arr.append(root.val)
+            inorder(root.right,arr)
+        a,b=[],[]
+        inorder(root1,a)
+        inorder(root2,b)
+        i=0
+        j=0
+        res=[]
+        while i<len(a) and j<len(b):
+            if a[i]<b[j]:
+                res.append(a[i])
+                i+=1
+            else:
+                res.append(b[j])
+                j+=1
+        while i<len(a):
+            res.append(a[i])
+            i+=1
+        while j<len(b):
+            res.append(b[j])
+            j+=1
+        return res
