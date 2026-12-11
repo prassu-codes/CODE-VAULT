@@ -17,6 +17,7 @@ DSA Solutions and Key Patterns - DSA404
 | ------- |
 | [0001-two-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0027-remove-element) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/prassu-codes/CODE-VAULT/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prassu-codes/CODE-VAULT/tree/master/0217-contains-duplicate) |
@@ -52,6 +53,7 @@ DSA Solutions and Key Patterns - DSA404
 ## Divide and Conquer
 |  |
 | ------- |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0169-majority-element) |
 ## Counting
 |  |
@@ -112,6 +114,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0098-validate-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
@@ -136,6 +139,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0098-validate-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0098-validate-binary-search-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0112-path-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0112-path-sum) |
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
@@ -157,6 +161,7 @@ DSA Solutions and Key Patterns - DSA404
 |  |
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0098-validate-binary-search-tree) |
+| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0450-delete-node-in-a-bst](https://github.com/prassu-codes/CODE-VAULT/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0701-insert-into-a-binary-search-tree) |
