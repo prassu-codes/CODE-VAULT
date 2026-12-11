@@ -123,6 +123,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/prassu-codes/CODE-VAULT/tree/master/0450-delete-node-in-a-bst) |
+| [0543-diameter-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -137,6 +138,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
+| [0543-diameter-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/0617-merge-two-binary-trees) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Tree
@@ -152,6 +154,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
 | [0450-delete-node-in-a-bst](https://github.com/prassu-codes/CODE-VAULT/tree/master/0450-delete-node-in-a-bst) |
+| [0543-diameter-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0701-insert-into-a-binary-search-tree) |
@@ -176,4 +179,8 @@ DSA Solutions and Key Patterns - DSA404
 | [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1305-all-elements-in-two-binary-search-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/1305-all-elements-in-two-binary-search-trees) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
