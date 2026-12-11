@@ -39,6 +39,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0229-majority-element-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0229-majority-element-ii) |
 | [0349-intersection-of-two-arrays](https://github.com/prassu-codes/CODE-VAULT/tree/master/0349-intersection-of-two-arrays) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/0442-find-all-duplicates-in-an-array) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/1305-all-elements-in-two-binary-search-trees) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/prassu-codes/CODE-VAULT/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Hash Table
 |  |
@@ -123,6 +124,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0617-merge-two-binary-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -134,6 +136,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0144-binary-tree-preorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/prassu-codes/CODE-VAULT/tree/master/0145-binary-tree-postorder-traversal) |
 | [0617-merge-two-binary-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/0617-merge-two-binary-trees) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Binary Tree
 |  |
 | ------- |
@@ -150,6 +153,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0617-merge-two-binary-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/1305-all-elements-in-two-binary-search-trees) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -169,4 +173,5 @@ DSA Solutions and Key Patterns - DSA404
 | [0450-delete-node-in-a-bst](https://github.com/prassu-codes/CODE-VAULT/tree/master/0450-delete-node-in-a-bst) |
 | [0700-search-in-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0700-search-in-a-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0701-insert-into-a-binary-search-tree) |
+| [1305-all-elements-in-two-binary-search-trees](https://github.com/prassu-codes/CODE-VAULT/tree/master/1305-all-elements-in-two-binary-search-trees) |
 <!---LeetCode Topics End-->
