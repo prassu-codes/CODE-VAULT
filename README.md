@@ -19,6 +19,7 @@ DSA Solutions and Key Patterns - DSA404
 | ------- |
 | [0001-two-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0027-remove-element) |
+| [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/prassu-codes/CODE-VAULT/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0169-majority-element) |
@@ -169,6 +170,7 @@ DSA Solutions and Key Patterns - DSA404
 ## Backtracking
 |  |
 | ------- |
+| [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
 ## Binary Search Tree
 |  |
@@ -183,4 +185,8 @@ DSA Solutions and Key Patterns - DSA404
 |  |
 | ------- |
 | [0543-diameter-of-binary-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0543-diameter-of-binary-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->
