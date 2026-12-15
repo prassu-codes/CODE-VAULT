@@ -19,6 +19,7 @@ DSA Solutions and Key Patterns - DSA404
 | ------- |
 | [0001-two-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0027-remove-element) |
+| [0046-permutations](https://github.com/prassu-codes/CODE-VAULT/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -171,6 +172,7 @@ DSA Solutions and Key Patterns - DSA404
 ## Backtracking
 |  |
 | ------- |
+| [0046-permutations](https://github.com/prassu-codes/CODE-VAULT/tree/master/0046-permutations) |
 | [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
