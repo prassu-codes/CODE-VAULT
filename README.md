@@ -20,6 +20,7 @@ DSA Solutions and Key Patterns - DSA404
 | [0001-two-sum](https://github.com/prassu-codes/CODE-VAULT/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0027-remove-element) |
 | [0046-permutations](https://github.com/prassu-codes/CODE-VAULT/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/prassu-codes/CODE-VAULT/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -39,6 +40,7 @@ DSA Solutions and Key Patterns - DSA404
 ## Sorting
 |  |
 | ------- |
+| [0047-permutations-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0047-permutations-ii) |
 | [0169-majority-element](https://github.com/prassu-codes/CODE-VAULT/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/prassu-codes/CODE-VAULT/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0229-majority-element-ii) |
@@ -173,6 +175,7 @@ DSA Solutions and Key Patterns - DSA404
 |  |
 | ------- |
 | [0046-permutations](https://github.com/prassu-codes/CODE-VAULT/tree/master/0046-permutations) |
+| [0047-permutations-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0047-permutations-ii) |
 | [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
