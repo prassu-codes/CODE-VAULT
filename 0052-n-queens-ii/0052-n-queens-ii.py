@@ -1,25 +1,26 @@
 class Solution:
     def totalNQueens(self, n: int) -> int: 
-        cols=set()
-        diag1=set()
-        diag2=set()
-        count=0 
+        cols=[False]*n 
+        diag=[False]*(2*n-1)
+        antidiag=[False]*(2*n-1)
         def solve(row):
-            nonlocal count
             if row==n:
-                count+=1
-                return
+                return 1
+            ways=0
             for col in range(n):
-                if (col in cols or
-                    row-col in diag1 or
-                    row+col in diag2):
+                d1=row-col+n-1
+                d2=row+col
+                if cols[col] or diag[d1] or antidiag[d2]:
                     continue
-                cols.add(col)
-                diag1.add(row-col)
-                diag2.add(row+col)
-                solve(row+1)
-                cols.remove(col)
-                diag1.remove(row-col)
-                diag2.remove(row+col)
-        solve(0)
-        return count
+                #place queen
+                cols[col]=True
+                diag[d1]=True
+                antidiag[d2]=True
+                ways+=solve(row+1)
+                #remove queen
+                cols[col]=False
+                diag[d1]=False
+                antidiag[d2]=False
+            return ways
+        return solve(0)
+        
