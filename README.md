@@ -176,6 +176,7 @@ DSA Solutions and Key Patterns - DSA404
 | ------- |
 | [0046-permutations](https://github.com/prassu-codes/CODE-VAULT/tree/master/0046-permutations) |
 | [0047-permutations-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0047-permutations-ii) |
+| [0052-n-queens-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0052-n-queens-ii) |
 | [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0090-subsets-ii) |
 | [0113-path-sum-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0113-path-sum-ii) |
@@ -197,4 +198,8 @@ DSA Solutions and Key Patterns - DSA404
 | ------- |
 | [0078-subsets](https://github.com/prassu-codes/CODE-VAULT/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0090-subsets-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/prassu-codes/CODE-VAULT/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
